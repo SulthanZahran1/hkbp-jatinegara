@@ -120,9 +120,9 @@ The root `Dockerfile` builds the Vue SPA with `VITE_API_BASE_URL=/api/v1`, build
 docker build -t hkbp-jatinegara .
 docker run --rm -p 8080:8080 \
   -e TURSO_URL=http://host.docker.internal:8081 \
-  -e OIDC_ISSUER=https://auth.hkbp.zahranm.cloud \
+  -e OIDC_ISSUER=https://auth.hkbp.zahranm.dev \
   -e OIDC_CLIENT_ID=hkbp-app -e OIDC_CLIENT_SECRET=... \
-  -e APP_BASE_URL=https://hkbp.zahranm.cloud \
+  -e APP_BASE_URL=https://hkbp.zahranm.dev \
   -e IDP_ADMIN_TOKEN=... \
   hkbp-jatinegara
 ```
@@ -134,11 +134,11 @@ PORT=8080
 SQLITE_PATH=/app/data/hkbp-jatinegara.db
 TURSO_URL=
 TURSO_AUTH_TOKEN=
-OIDC_ISSUER=https://auth.hkbp.zahranm.cloud
+OIDC_ISSUER=https://auth.hkbp.zahranm.dev
 OIDC_CLIENT_ID=hkbp-app
 OIDC_CLIENT_SECRET=<oidc-client-secret>
-APP_BASE_URL=https://hkbp.zahranm.cloud
-IDP_ADMIN_BASE_URL=https://auth.hkbp.zahranm.cloud
+APP_BASE_URL=https://hkbp.zahranm.dev
+IDP_ADMIN_BASE_URL=https://auth.hkbp.zahranm.dev
 IDP_ADMIN_TOKEN=<idp-admin-api-token>
 BOOTSTRAP_ADMIN_EMAIL=<first-admin-verified-email>
 STATIC_DIR=/app/frontend/dist
